@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Bot Office — Live Floor</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/office.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.module.min.js",
+      "three/addons/": "./vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script>
+    window.OFFICE_STATUS_URL = "https://gist.githubusercontent.com/ksolo21-web/ac48459727e5e58bc3e4d445f015d6ea/raw/status.json";
+    window.OFFICE_STATUS_FALLBACK = "status.json";
+    window.OFFICE_STATUS_INTERVAL_MS = 60000;
+  </script>
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-card">
+      <div class="k">LOADING FLOOR</div>
+      <div class="bar"><span id="loadbar"></span></div>
+      <div id="loadmsg">Preparing the office…</div>
+    </div>
+  </div>
+  <div id="app">
+    <canvas id="c"></canvas>
+    <div id="labels"></div>
+    <div id="hud">
+      <div class="topbar">
+        <div class="live-badge">
+          <span class="dot"></span>
+          <span class="k">LIVE</span>
+          <span class="t">LIVE OFFICE · OPEN FLOOR</span>
+        </div>
+        <div class="filters" id="filters">
+          <button data-filter="all" class="on">All</button>
+          <button data-filter="havenline">Havenline</button>
+          <button data-filter="oakx">OAKX</button>
+          <button data-filter="compliance">Compliance</button>
+        </div>
+      </div>
+      <div class="roster" id="roster"></div>
+      <aside class="feed">
+        <h2>Activity feed</h2>
+        <div class="feed-list" id="feed"></div>
+      </aside>
+      <section class="inspector" id="inspector"></section>
+      <div id="fps">– fps</div>
+      <div class="hint">Drag to orbit · scroll to zoom · click a bot · <kbd>1</kbd> overview <kbd>2</kbd> Havenline <kbd>3</kbd> OAKX <kbd>4</kbd> Alfred · <kbd>Esc</kbd> closes</div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

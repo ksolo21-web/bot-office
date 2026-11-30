@@ -1,0 +1,264 @@
+{
+  "updatedAt": "2026-11-30T16:05:49-05:00",
+  "event": null,
+  "eventTarget": null,
+  "bots": {
+    "alfred": {
+      "state": "working",
+      "task": "Polishing the live office and wiring desk status",
+      "bubble": null
+    },
+    "compass": {
+      "state": "working",
+      "task": "Updating the scoring standard (Economy-W1.csv)",
+      "bubble": null
+    },
+    "forge": {
+      "state": "working",
+      "task": "Updating perf-0109.tar.gz",
+      "bubble": null
+    },
+    "warden": {
+      "state": "reviewing",
+      "task": "Replaying the 0.10.8 gate on 301f835a",
+      "bubble": null
+    },
+    "loom": {
+      "state": "working",
+      "task": "Rebuilding Coat A hands, grip, and textures",
+      "bubble": null
+    },
+    "beacon": {
+      "state": "idle",
+      "task": "World 1 store drafts on hold while Havenline is the focus",
+      "bubble": null
+    },
+    "scout": {
+      "state": "idle",
+      "task": "OAKX product research is paused",
+      "bubble": null
+    },
+    "echo": {
+      "state": "idle",
+      "task": "OAKX social accounts are paused",
+      "bubble": null
+    },
+    "shield": {
+      "state": "idle",
+      "task": "OAKX compliance review is paused",
+      "bubble": null
+    },
+    "ledger": {
+      "state": "idle",
+      "task": "OAKX finance work is paused",
+      "bubble": null
+    },
+    "pulse": {
+      "state": "idle",
+      "task": "OAKX campaign work is paused",
+      "bubble": null
+    }
+  },
+  "feed": [
+    {
+      "t": "2026-11-30T11:07:00-05:00",
+      "bot": "warden",
+      "text": "Gating 0.10.8 and waiting to rescore Coat A."
+    },
+    {
+      "t": "2026-11-30T11:06:00-05:00",
+      "bot": "loom",
+      "text": "Fixing Coat A hands and grip at 1.90 m."
+    },
+    {
+      "t": "2026-11-30T11:05:00-05:00",
+      "bot": "compass",
+      "text": "Writing the split-height spec: player 1.90 m, survivors 1.75 m."
+    },
+    {
+      "t": "2026-11-30T11:04:00-05:00",
+      "bot": "shield",
+      "text": "Reviewing store policy drafts before anything is written to the store."
+    },
+    {
+      "t": "2026-11-30T11:03:00-05:00",
+      "bot": "scout",
+      "text": "Vetting products already listed on CJ."
+    },
+    {
+      "t": "2026-11-30T11:02:00-05:00",
+      "bot": "echo",
+      "text": "Continuing Instagram verification."
+    },
+    {
+      "t": "2026-11-30T11:01:00-05:00",
+      "bot": "ledger",
+      "text": "Building the tax reserve plan."
+    },
+    {
+      "t": "2026-11-30T11:00:00-05:00",
+      "bot": "beacon",
+      "text": "World 1 store drafts stay paused until 0.10.8 passes."
+    },
+    {
+      "t": "2026-11-30T13:39:53-05:00",
+      "bot": "alfred",
+      "text": "Polishing the live office and wiring desk status"
+    },
+    {
+      "t": "2026-11-30T13:39:54-05:00",
+      "bot": "compass",
+      "text": "Drafting the new reference acceptance policy"
+    },
+    {
+      "t": "2026-11-30T13:39:54-05:00",
+      "bot": "forge",
+      "text": "Building the signed 0.10.8 playground APK"
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "warden",
+      "text": "Trimming the Fold7 checklist to a fresh install"
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "loom",
+      "text": "Working on Coat A (crowd5c_props_axemeshyR_Right_top.png)"
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "beacon",
+      "text": "World 1 store drafts on hold while Havenline is the focus"
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "scout",
+      "text": "OAKX work is paused."
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "echo",
+      "text": "OAKX work is paused."
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "shield",
+      "text": "OAKX work is paused."
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "ledger",
+      "text": "OAKX work is paused."
+    },
+    {
+      "t": "2026-11-30T13:39:55-05:00",
+      "bot": "pulse",
+      "text": "OAKX work is paused."
+    },
+    {
+      "t": "2026-11-30T13:40:11-05:00",
+      "bot": "loom",
+      "text": "Rebuilding Coat A hands, grip, and textures"
+    },
+    {
+      "t": "2026-11-30T13:43:46-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (t11-vs-t10-reconcile.md)"
+    },
+    {
+      "t": "2026-11-30T13:44:32-05:00",
+      "bot": "warden",
+      "text": "Replaying the 0.10.8 gate on 301f835a"
+    },
+    {
+      "t": "2026-11-30T13:50:15-05:00",
+      "bot": "alfred",
+      "text": "Coordinating Havenline and the office floor"
+    },
+    {
+      "t": "2026-11-30T13:51:26-05:00",
+      "bot": "alfred",
+      "text": "Polishing the live office and wiring desk status"
+    },
+    {
+      "t": "2026-11-30T13:52:33-05:00",
+      "bot": "alfred",
+      "text": "Coordinating Havenline and the office floor"
+    },
+    {
+      "t": "2026-11-30T13:52:37-05:00",
+      "bot": "forge",
+      "text": "0.10.9 performance work on top of the save fix"
+    },
+    {
+      "t": "2026-11-30T13:53:00-05:00",
+      "bot": "alfred",
+      "text": "Polishing the live office and wiring desk status"
+    },
+    {
+      "t": "2026-11-30T13:53:01-05:00",
+      "bot": "forge",
+      "text": "Updating perf-0109-3x-run.out"
+    },
+    {
+      "t": "2026-11-30T14:05:10-05:00",
+      "bot": "alfred",
+      "text": "Coordinating Havenline and the office floor"
+    },
+    {
+      "t": "2026-11-30T14:05:32-05:00",
+      "bot": "alfred",
+      "text": "Polishing the live office and wiring desk status"
+    },
+    {
+      "t": "2026-11-30T14:07:00-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (steam_saw-initial.png)"
+    },
+    {
+      "t": "2026-11-30T14:07:22-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (rear_projected_mask.png)"
+    },
+    {
+      "t": "2026-11-30T14:11:25-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (Field-Loop.mp4.box-store-snap-ea734e1762eef477)"
+    },
+    {
+      "t": "2026-11-30T14:11:25-05:00",
+      "bot": "forge",
+      "text": "Building the signed 0.10.8 playground APK"
+    },
+    {
+      "t": "2026-11-30T14:11:47-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (rear_projected_mask.png)"
+    },
+    {
+      "t": "2026-11-30T14:11:48-05:00",
+      "bot": "forge",
+      "text": "Updating perf-0109-3x-run.out"
+    },
+    {
+      "t": "2026-11-30T15:57:54-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (Economy-W1.csv)"
+    },
+    {
+      "t": "2026-11-30T15:57:54-05:00",
+      "bot": "forge",
+      "text": "Updating perf-0109.tar.gz"
+    },
+    {
+      "t": "2026-11-30T16:01:38-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (havenline-balance-tuning.xlsx)"
+    },
+    {
+      "t": "2026-11-30T16:01:59-05:00",
+      "bot": "compass",
+      "text": "Updating the scoring standard (Economy-W1.csv)"
+    }
+  ]
+}
